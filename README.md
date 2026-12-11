@@ -18,6 +18,10 @@ pnpm build
 pnpm preview
 ```
 
+## Curriculum PDFs
+
+Keep the `cv` and `webpage` checkouts in the same parent directory and install dependencies in both. Run `pnpm sync:cv` from `webpage` to build the three language versions in `cv` and copy the generated PDFs to `public/cvs/`. Run `pnpm build` to verify the site with the updated files.
+
 ## 📦 Deployment
 
 This site is automatically deployed to GitHub Pages via GitHub Actions when pushing to the `main` branch.

@@ -1,7 +1,7 @@
 export const translations = {
   en: {
     title: "Tech Lead",
-    about: "Senior software engineer with solid experience in backend development and strong fullstack capability, including cloud infrastructure and frontend interfaces. Fast learner with excellent technical skills.",
+    about: "Backend-focused software engineer and platform tech lead. I build and operate business-critical workflows for billing and legal automation, and lead platform integrations and authentication work.",
     sections: {
       experience: "Experience",
       projects: "Projects",
@@ -53,9 +53,11 @@ export const translations = {
           {
             role: "Tech Lead, Platform Squad",
             highlights: [
-              "Leading a 3-4 engineer platform squad building backend and frontend systems for a lawtech product with ~15k MAU",
-              "Driving a unified SSO login and renewing the authentication architecture on OAuth2/OIDC",
-              "Leading squad planning, code reviews, and technical interviews",
+              "Contribute to B2B and B2B2B from the Platform team. Designed the tenant architecture, implemented account administration workflows, and helped build credit accounting and consumption.",
+              "Designed and led the migration to centralized single sign-on (SSO) using OAuth 2.0 and JWKS, and built dashboards to measure login completion by cohort and identify drop-off by step across more than 10,600 daily logins.",
+              "Designed and led the rollout of endpoint-level authorization with new roles, replacing a two-role access model in the fintech operation.",
+              "Led the data lake to CRM integration, which synchronizes hundreds of thousands of records per day.",
+              "Lead a platform team of four engineers working on a legal technology product with approximately 15,000 monthly active users.",
             ],
           },
           {
@@ -71,7 +73,7 @@ export const translations = {
       beyond: {
         role: "Backend Developer",
         highlights: [
-          "Technical owner of legal automation platform, helping 10x growth in active clients",
+          "Technical owner of legal automation platform, as it grew from 10 to nearly 200 client contracts",
           "Built and maintained legal automation flows with Node.js, Puppeteer and BullMQ, achieving 2,000+ daily runs",
           "Fixed critical failures increasing automation success rate by 10+ percentage points",
           "Modernized NodeJS codebase, tripling startup speed and improving developer experience",
@@ -148,7 +150,7 @@ export const translations = {
   },
   pt: {
     title: "Tech Lead",
-    about: "Engenheiro de software sênior com forte experiência em backend e atuação fullstack, incluindo infraestrutura em nuvem e desenvolvimento frontend. Aprendiz rápido, com capacidade técnica sólida e foco em resolver problemas reais.",
+    about: "Engenheiro de software com foco em backend e líder técnico de plataforma. Desenvolvo e opero fluxos críticos de faturamento e automação jurídica, além de liderar integrações e iniciativas de autenticação.",
     sections: {
       experience: "Experiência",
       projects: "Projetos",
@@ -200,9 +202,11 @@ export const translations = {
           {
             role: "Tech Lead, Squad de Plataforma",
             highlights: [
-              "Lidero uma squad de plataforma com 3-4 engenheiros, construindo sistemas de backend e frontend para um produto lawtech com ~15 mil MAU",
-              "Conduzindo a construção de um login unificado (SSO) e renovando a arquitetura de autenticação em OAuth2/OIDC",
-              "Lidero o planejamento da squad, code reviews e entrevistas técnicas",
+              "Atuo nas frentes B2B e B2B2B pelo time de Plataforma. Arquitetei o sistema de tenants, implementei fluxos de administração de contas e contribuí para a contabilização e o consumo de créditos.",
+              "Arquitetei e liderei a migração para um login único (SSO) centralizado, com OAuth 2.0 e validação de tokens via JWKS. Construí painéis para medir a conclusão do login por coorte e identificar etapas de abandono em um volume superior a 10,6 mil logins por dia.",
+              "Arquitetei e liderei a migração de um modelo de acesso com dois papéis para autorização por endpoint com novos papéis, em uso na operação de fintech.",
+              "Liderei a integração entre o data lake e o CRM, que sincroniza centenas de milhares de registros por dia.",
+              "Lidero um time de plataforma com quatro engenheiros em um produto jurídico com cerca de 15 mil usuários ativos mensais.",
             ],
           },
           {
@@ -218,7 +222,7 @@ export const translations = {
       beyond: {
         role: "Desenvolvedor Backend",
         highlights: [
-          "Responsável técnico da plataforma de automação jurídica, contribuindo para um crescimento de 10x no número de clientes ativos",
+          "Responsável técnico da plataforma de automação jurídica, durante o crescimento de 10 para quase 200 contratos de clientes",
           "Desenvolvi e mantive fluxos de automação com Node.js, Puppeteer e BullMQ, alcançando mais de 2.000 execuções diárias",
           "Corrigi falhas críticas que aumentaram a taxa de sucesso das automações em mais de 10 pontos percentuais",
           "Modernizei a base Node.js, triplicando o tempo de inicialização e melhorando significativamente a experiência dos desenvolvedores",
@@ -295,7 +299,7 @@ export const translations = {
   },
   fr: {
     title: "Tech Lead",
-    about: "Ingénieur logiciel senior avec une solide expérience en développement backend et une forte capacité fullstack, incluant l'infrastructure cloud et le développement frontend. Apprentissage rapide, grande maîtrise technique et forte orientation vers la résolution de problèmes concrets.",
+    about: "Ingénieur logiciel spécialisé en backend et tech lead plateforme. Je développe et exploite des systèmes de facturation et d’automatisation juridique, et je pilote des intégrations et des projets d’authentification.",
     sections: {
       experience: "Expérience",
       projects: "Projets",
@@ -347,9 +351,11 @@ export const translations = {
           {
             role: "Tech Lead, Équipe Plateforme",
             highlights: [
-              "Dirige une équipe plateforme de 3 à 4 ingénieurs, développant des systèmes backend et frontend pour un produit lawtech comptant environ 15 000 utilisateurs actifs mensuels",
-              "Pilote la mise en place d'une connexion unique (SSO) et la refonte de l'architecture d'authentification sur OAuth2/OIDC",
-              "Anime la planification de l'équipe, les revues de code et les entretiens techniques",
+              "Je contribue aux initiatives B2B et B2B2B au sein de l’équipe plateforme. J’ai conçu l’architecture multi-tenant, développé des parcours de gestion des comptes et contribué à la comptabilisation et à la consommation des crédits.",
+              "J’ai conçu et piloté la migration vers une authentification unique (SSO) centralisée avec OAuth 2.0 et la validation des jetons via JWKS. J’ai créé des tableaux de bord pour mesurer la finalisation de la connexion par cohorte et repérer les étapes d’abandon sur plus de 10 600 connexions par jour.",
+              "J’ai conçu et piloté le passage d’un modèle d’accès à deux rôles à des autorisations par endpoint avec de nouveaux rôles, en service dans l’activité fintech.",
+              "J’ai piloté l’intégration entre le data lake et le CRM, qui synchronise plusieurs centaines de milliers d’enregistrements par jour.",
+              "Je dirige une équipe plateforme de quatre ingénieurs qui travaille sur un produit juridique comptant environ 15 000 utilisateurs actifs mensuels.",
             ],
           },
           {
@@ -365,7 +371,7 @@ export const translations = {
       beyond: {
         role: "Développeur Backend",
         highlights: [
-          "Responsable technique de la plateforme d'automatisation juridique, contribuant à une croissance de 10x du nombre de clients actifs",
+          "Responsable technique de la plateforme d'automatisation juridique, lors du passage de 10 à près de 200 contrats clients",
           "Conception et maintenance de flux d'automatisation avec Node.js, Puppeteer et BullMQ, atteignant plus de 2 000 exécutions par jour",
           "Correction de pannes critiques, augmentant le taux de réussite des automatisations de plus de 10 points",
           "Modernisation de la base Node.js, triplant la vitesse de démarrage et améliorant l'expérience développeur",

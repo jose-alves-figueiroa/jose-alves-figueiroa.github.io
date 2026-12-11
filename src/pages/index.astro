@@ -13,6 +13,11 @@ type Language = "en" | "pt" | "fr";
 // Client-side script will handle language switching
 const lang: Language = defaultLanguage;
 const t = getTranslations(lang);
+const cvUrls = {
+  pt: "/cvs/Jose_Figueiroa_CV.pdf",
+  en: "/cvs/Jose_Figueiroa_CV__EN_.pdf",
+  fr: "/cvs/Jose_Figueiroa_CV__FR_.pdf",
+};
 
 // Helper to translate months and "Present" in period strings
 function translatePeriod(period: string, months: typeof t.months, present: string): string {
@@ -95,7 +100,7 @@ function countryLabel(location: string): string {
           </svg>
           GitHub
         </a>
-        <a href={lang === "pt" ? "/cvs/Jose_Figueiroa_CV.pdf" : lang === "fr" ? "/cvs/Jose_Figueiroa_CV__FR_.pdf" : "/cvs/Jose_Figueiroa_CV__EN_.pdf"} target="_blank" rel="noopener" class="link inline-flex items-center gap-1.5">
+        <a href={cvUrls[lang]} target="_blank" rel="noopener" class="link inline-flex items-center gap-1.5">
           <span data-i18n="cvDownload">{t.cvDownload}</span>
         </a>
       </nav>
@@ -387,7 +392,7 @@ function countryLabel(location: string): string {
   </main>
 </Layout>
 
-<script define:vars={{ translations }}>
+<script define:vars={{ translations, cvUrls }}>
   function detectLanguage() {
     const urlParams = new URLSearchParams(window.location.search);
     const queryLang = urlParams.get("lang");
@@ -489,11 +494,6 @@ function countryLabel(location: string): string {
     const cvSpan = document.querySelector('span[data-i18n="cvDownload"]');
     const cvLink = cvSpan?.closest('a');
     if (cvLink) {
-      const cvUrls = {
-        pt: "/cvs/Jose_Figueiroa_CV.pdf",
-        en: "/cvs/Jose_Figueiroa_CV__EN_.pdf",
-        fr: "/cvs/Jose_Figueiroa_CV__FR_.pdf"
-      };
       cvLink.setAttribute("href", cvUrls[lang] || cvUrls.en);
     }
     

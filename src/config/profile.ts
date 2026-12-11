@@ -282,7 +282,7 @@ export const profile = {
   
   photo: "/profile.png",
 
-  about: "Senior software engineer with solid experience in backend development and strong fullstack capability, including cloud infrastructure and frontend interfaces. Fast learner with excellent technical skills.",
+  about: "Backend-focused software engineer and platform tech lead. I build and operate business-critical workflows for billing and legal automation, and lead platform integrations and authentication work.",
 
   scheduling: [
     { duration: "15min", url: "https://calendar.app.google/oxNb71s1iR8wgYp19" },
@@ -299,15 +299,17 @@ export const profile = {
       period: "Oct 2025 — Present",
       highlights: [],
       highlight: true,
-      technologies: ["Node.js", "TypeScript", "NestJS", "Java", "React", "PostgreSQL", "AWS", "Ory"],
+      technologies: ["Node.js", "TypeScript", "NestJS", "Java", "React", "PostgreSQL", "AWS"],
       positions: [
         {
           role: "Tech Lead, Platform Squad",
           period: "May 2026 — Present",
           highlights: [
-            "Leading a 3-4 engineer platform squad building backend and frontend systems for a lawtech product with ~15k MAU",
-            "Driving a unified SSO login and renewing the authentication architecture on OAuth2/OIDC",
-            "Leading squad planning, code reviews, and technical interviews",
+            "Contribute to B2B and B2B2B from the Platform team. Designed the tenant architecture, implemented account administration workflows, and helped build credit accounting and consumption.",
+            "Designed and led the migration to centralized single sign-on (SSO) using OAuth 2.0 and JWKS, and built dashboards to measure login completion by cohort and identify drop-off by step across more than 10,600 daily logins.",
+            "Designed and led the rollout of endpoint-level authorization with new roles, replacing a two-role access model in the fintech operation.",
+            "Led the data lake to CRM integration, which synchronizes hundreds of thousands of records per day.",
+            "Lead a platform team of four engineers working on a legal technology product with approximately 15,000 monthly active users.",
           ],
         },
         {
